@@ -1,0 +1,514 @@
+/* LOGO DOS VIDEOGAMES NA HEADER */
+.logo-videogames {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+}
+
+.logo-videogames img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation: trocar 2.25s infinite;
+    animation-fill-mode: backwards;
+}
+
+.logo-videogames img:nth-child(2) {
+    animation-delay: 1.5s;
+}
+
+.logo-videogames img:nth-child(3) {
+    animation-delay: 0.75s;
+}
+
+@keyframes trocar {
+    0%       { opacity: 0; transform: scale(0.25); }
+    5%, 30%  { opacity: 1; transform: scale(1); }
+    35%, 100% { opacity: 0; transform: scale(0.25); }
+}
+
+/* MENU DE NAVEGAÇÃO */
+.menu-navegacao {
+    background-color: #c8d9e3;
+    border: 2px solid #6b8a99;
+    max-width: 560px;
+    margin: 1rem auto;
+}
+
+.menu-navegacao a {
+  color: #540034;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-navegacao ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 2.5rem;
+    padding: 0;
+    margin: 0.6rem 0;
+}
+
+/* CORPO DA PÁGINA: 3 COLUNAS */
+.corpo {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    gap: 1rem;
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+}
+
+/* as 3 caixas creme */
+.lateral-esquerda,
+.corpo main,
+.lateral-direita {
+    background-color: #fffff5;
+    border: 2px solid #f0f0d8;
+    border-radius: 12px;
+    padding: 1rem;
+    box-sizing: border-box;
+    color: #2b2b2b;
+}
+
+/* links do corpo da página */
+.corpo a {
+    color: #540034;
+    font-weight: bold;
+}
+
+/* coluna esquerda */
+.links-laterais {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+}
+
+.links-laterais li {
+    margin-bottom: 0.3rem;
+}
+
+.links-laterais a {
+    text-decoration: underline;
+}
+
+.texto-pequeno {
+    font-size: 0.75rem;
+    line-height: 1.4;
+    margin: 0 0 1rem;
+}
+
+.anuncio {
+    background-color: #6b9bb3;
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 0.5rem;
+}
+
+/* conteúdo principal */
+.corpo main {
+    text-align: center;
+}
+
+.corpo main h1 {
+    margin-top: 0;
+}
+
+.corpo main section {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px dotted #c9c9a8;
+}
+
+/* coluna direita */
+.lateral-direita h3 {
+    margin-top: 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.posts-recentes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.posts-recentes li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dotted #c9c9a8;
+}
+
+.posts-recentes a {
+    text-decoration: none;
+}
+
+.data {
+    display: block;
+    font-size: 0.75rem;
+    color: #777777;
+}
+
+/* RODAPÉ */
+.rodape {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.rodape p {
+  color:#000000;
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+.rodape a {
+  text-decoration: none;
+  color: #540034;
+}
+
+/* ----- PÁGINA SOBRE ----- */
+.pagina-sobre {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+}
+
+.caixa-sobre {
+    flex: 1;
+    max-width: 520px;
+    min-height: 260px;
+    margin-top: 1.5rem;
+    background-color: #fffff5;
+    border: 2px solid #f0f0d8;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    color: #2b2b2b;
+}
+
+.caixa-sobre h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.disclaimer {
+    font-size: 10px;
+    color: #b494a8;
+}
+
+/* coluna de 4 rostos, um embaixo do outro */
+.rostos {
+    display: flex;
+    flex-direction: column;
+    width: 70px;
+    height: 70px;
+}
+
+#links {
+    text-align: center;
+}
+
+#links ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+    margin: 1rem 0 0;
+    padding: 0;
+}
+
+#links img {
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+}
+
+
+/* ----- PÁGINA GALERIA: 2 linhas de 4 imagens ----- */
+.galeria {
+    max-width: 1000px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+}
+
+.linha-galeria {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.foto {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fffff5;
+    border: 2px solid #f0f0d8;
+    border-radius: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+    color: #2b2b2b;
+}
+
+.foto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* largura de cada imagem */
+.linha1 .foto:nth-child(1) { flex: 3; }
+.linha1 .foto:nth-child(2) { flex: 4; }
+.linha1 .foto:nth-child(3) { flex: 3; }
+.linha1 .foto:nth-child(4) { flex: 4; }
+
+.linha2 .foto:nth-child(1) { flex: 3; }
+.linha2 .foto:nth-child(2) { flex: 2; }
+.linha2 .foto:nth-child(3) { flex: 5; }
+.linha2 .foto:nth-child(4) { flex: 3.5; }
+
+/* ----- TELAS PEQUENAS ----- */
+@media (max-width: 900px) {
+    .corpo {
+        grid-template-columns: 1fr;
+    }
+
+    .corpo main {
+        order: -1;
+    }
+}
+
+
+@media (max-width: 800px) {
+    .pagina-sobre {
+        flex-wrap: wrap;
+    }
+
+    .caixa-sobre {
+        order: -1;
+        flex: 1 1 100%;
+    }
+
+    .rostos {
+        flex: 1 1 100%;
+        flex-direction: row;
+        justify-content: center;
+        margin-top: 0;
+    }
+
+    .rostos img {
+        width: 70px;
+        height: 70px;
+        object-fit: contain;
+    }
+}
+
+@media (max-width: 700px) {
+    .linha-galeria {
+        flex-wrap: wrap;
+    }
+
+    .linha1 .foto:nth-child(n),
+    .linha2 .foto:nth-child(n) {
+        flex: 1 1 calc(50% - 1rem);
+    }
+}
+
+/* ===== CELULARES (até 600px) ===== */
+@media (max-width: 600px) {
+
+    /* menu: links mais juntos e com área de toque maior */
+    .menu-navegacao {
+        margin: 1rem 0.5rem;
+    }
+
+    .menu-navegacao ul {
+        flex-wrap: wrap;
+        gap: 0.4rem 1.2rem;
+        padding: 0 0.5rem;
+    }
+
+    .menu-navegacao a {
+        display: inline-block;
+        padding: 0.3rem 0;
+    }
+
+    /* galeria */
+    .galeria {
+        padding: 0 0.5rem;
+    }
+
+    .linha-galeria {
+        gap: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .foto {
+        height: 130px;
+    }
+}
+
+
+/* ===== HOVER ===== */
+
+/* ----- transições (fazem as mudanças acontecerem suavemente) ----- */
+* {
+    transition: color 0.25s, transform 0.25s, text-shadow 0.25s, box-shadow 0.25s, filter 0.25s;
+}
+
+.menu-navegacao li {
+    transition: transform 0.5s, filter 0.2s;
+}
+
+.corpo a,
+.rodape a {
+    transition: filter 0.3s;
+}
+
+.links-laterais a {
+    display: inline-block;
+    transition: transform 0.25s, filter 0.3s;
+}
+
+.posts-recentes li {
+    transition: transform 0.25s, background-color 0.25s;
+}
+
+.foto {
+    transition: transform 0.3s, filter 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.anuncio {
+    cursor: pointer;
+}
+
+/* ----- (só em aparelhos com mouse; no celular não "grudam" depois do toque) ----- */
+@media (hover: hover) {
+
+    /* logo dos consoles: cresce e inclina */
+    .logo-videogames:hover {
+        transform: scale(1.2) rotate(-4deg);
+    }
+
+    /* menu */
+    .menu-navegacao:hover {
+        box-shadow: 0 0 5px #6b8a99;
+    }
+
+    .menu-navegacao li:hover {
+        transform: scale(1.075);
+        filter: brightness(1.5);
+    }
+
+    .menu-navegacao a:hover {
+        color: #9b1c1c;
+        text-decoration: underline;
+    }
+
+    /* links do corpo da página e do rodapé */
+    .corpo a:hover {
+        filter: brightness(1.8);
+    }
+
+    .rodape a:hover {
+        filter: brightness(2);
+    }
+
+    /* as 3 caixas creme (e a caixa do Sobre) sobem e ganham sombra */
+    .lateral-esquerda:hover,
+    .corpo main:hover,
+    .lateral-direita:hover,
+    .caixa-sobre:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(84, 0, 52, 0.18);
+        border-color: #d9d9a8;
+    }
+
+    /* títulos ficam vermelhos e brilham */
+    .corpo main h1:hover,
+    .corpo main h2:hover,
+    .lateral-direita h3:hover,
+    .caixa-sobre h1:hover,
+    #links h3:hover,
+    #links h4:hover {
+        color: #9b1c1c;
+        text-shadow: 0 0 2px rgba(155, 28, 28, 0.3);
+    }
+
+    /* parágrafos ficam vinho e sobem um pouquinho */
+    .corpo main p:hover,
+    .caixa-sobre p:hover {
+        color: #540034;
+        transform: translateY(-2px);
+    }
+
+    /* coluna esquerda */
+    .links-laterais a:hover {
+        transform: translateX(6px);
+    }
+
+    .texto-pequeno:hover {
+        color: #540034;
+    }
+
+    .anuncio:hover {
+        transform: scale(1.06) rotate(-1.5deg);
+        filter: brightness(1.15);
+        box-shadow: 0 0 14px #6b9bb3;
+    }
+
+    /* coluna direita: o post anda pro lado e ganha fundo */
+    .posts-recentes li:hover {
+        background-color: #f6f3d4;
+        transform: translateX(4px);
+    }
+
+    .posts-recentes li:hover .data {
+        color: #9b1c1c;
+    }
+
+    .posts-recentes a:hover {
+        text-decoration: underline;
+    }
+
+    /* rostos do Sobre: crescem e inclinam */
+    .rostos img:hover {
+        transform: scale(1.15) rotate(-3deg);
+    }
+
+    /* logo do IF */
+    #links a:hover img {
+        transform: scale(1.4) rotate(6deg);
+        filter: brightness(1.3);
+    }
+
+    /* galeria: a foto cresce e a imagem dentro dá zoom */
+    .foto:hover {
+        transform: scale(1.04);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+        border-color: #6b9bb3;
+    }
+
+    .foto:hover img {
+        transform: scale(1.12);
+    }
+
+    /* rodapé */
+    .rodape p:hover {
+        color: #9b1c1c;
+        transform: translateY(-2px);
+    }
+}
